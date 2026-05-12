@@ -1,0 +1,56 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Local env / secrets
+.env
+.env.*
+
+# IDE / VCS
+.idea/
+.vscode/
+.git/
+.gitignore
+.DS_Store
+
+# Runtime / generated data (use volumes instead)
+logs/
+logs/*
+media/
+media/*
+staticfiles/
+staticfiles/*
+chroma_db/
+chroma_db/*
+bm25_indexes/
+bm25_indexes/*
+db.sqlite3
+*.sqlite3
+*.db
+
+# Build / artifacts
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+dist/
+build/
+*.egg-info/
+
+# Optional large data
+media/knowledge_base/
+
+# Docker related
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Documentation
+README*.md
+*.md
+
+# Database dumps
+*.sql
+db/
